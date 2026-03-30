@@ -8,6 +8,11 @@ import JobList from './components/JobList';
 import JobForm from './components/JobForm';
 import Dashboard from './components/Dashboard';
 
+
+const DummyStyledComponent = styled.div`
+  display: none; /* This component won't be rendered or affect anything */
+`;
+
 const App = () => {
   const [theme, setTheme] = useState('light');
   const [jobs, setJobs] = useState(() => { 
