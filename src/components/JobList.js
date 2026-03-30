@@ -7,25 +7,25 @@ const ListContainer = styled.div`
   color: ${(props) => props.theme.text};
 `;
 
-const FiltersContainer = styled.div`
-  margin-bottom: 20px;
-`;
+// const FiltersContainer = styled.div`
+//   margin-bottom: 20px;
+// `;
 
-const Input = styled.input`
-  margin-right: 10px;
-  padding: 8px;
-  border: 1px solid ${(props) => props.theme.text};
-  background-color: ${(props) => props.theme.body};
-  color: ${(props) => props.theme.text};
-`;
+// const Input = styled.input`
+//   margin-right: 10px;
+//   padding: 8px;
+//   border: 1px solid ${(props) => props.theme.text};
+//   background-color: ${(props) => props.theme.body};
+//   color: ${(props) => props.theme.text};
+// `;
 
-const Select = styled.select`
-  margin-right: 10px;
-  padding: 8px;
-  border: 1px solid ${(props) => props.theme.text};
-  background-color: ${(props) => props.theme.body};
-  color: ${(props) => props.theme.text};
-`;
+// const Select = styled.select`
+//   margin-right: 10px;
+//   padding: 8px;
+//   border: 1px solid ${(props) => props.theme.text};
+//   background-color: ${(props) => props.theme.body};
+//   color: ${(props) => props.theme.text};
+// `;
 
 const JobItem = styled.div`
   background-color: ${(props) => props.theme.body};
